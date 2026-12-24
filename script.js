@@ -304,9 +304,40 @@ if (footerYear) {
 
         });
 
-        window.addEventListener("resize", updateControls);
+// Initialize testimonial controls near the visible area
 
-        updateControls();
+if ("IntersectionObserver" in window) {
+
+    const controlsObserver = new IntersectionObserver(
+        (entries, observer) => {
+
+            if (entries.some(entry => entry.isIntersecting)) {
+
+                updateControls();
+
+                window.addEventListener(
+                    "resize",
+                    updateControls
+                );
+
+                observer.disconnect();
+            }
+
+        },
+        {
+            rootMargin: "300px 0px"
+        }
+    );
+
+    controlsObserver.observe(track);
+
+} else {
+
+    window.addEventListener("resize", updateControls);
+
+    updateControls();
+
+}
 
     }
 
