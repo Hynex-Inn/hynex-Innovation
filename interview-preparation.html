@@ -506,6 +506,29 @@
             }
         }
 
+        /* Balanced Service Card Alignment */
+
+@media (min-width: 901px) {
+
+    .service-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr));
+    }
+
+    .service-grid .service-card {
+        grid-column: span 2;
+    }
+
+    .service-grid .service-card:nth-child(4):nth-last-child(2),
+    .service-grid .service-card:nth-child(5):last-child {
+        grid-column: span 3;
+    }
+
+    .service-grid .service-card:nth-child(4):last-child {
+        grid-column: span 2;
+        grid-column-start: 3;
+    }
+}
+
     </style>
 
 </head>
