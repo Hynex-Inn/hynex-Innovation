@@ -1,0 +1,1067 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interview Preparation & Career Coaching Services | Hynex Innovation</title>
+
+    <meta name="description" content="Professional interview preparation, mock interviews, technical interview coaching, communication training and career development services across the USA, Canada and UK.">
+
+    <link rel="canonical" href="https://hynexinnovation.com/interview-preparation.html">
+    <link rel="icon" href="hynex-logo.png">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 130px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #102447;
+            line-height: 1.7;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1180px;
+            margin: auto;
+        }
+
+        header {
+            background: #ffffff;
+            border-bottom: 1px solid #e2eaf5;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 14px 0;
+        }
+
+        .logo {
+            width: 165px;
+            max-width: 100%;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #102447;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #1769f5;
+        }
+
+        .hero {
+            padding: 100px 0;
+            background: radial-gradient(
+                circle at 85% 20%,
+                #dceaff,
+                #f5f9ff 50%,
+                #ffffff
+            );
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            align-items: center;
+            gap: 65px;
+        }
+
+        .eyebrow {
+            color: #1769f5;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: clamp(36px, 5vw, 60px);
+            line-height: 1.15;
+            letter-spacing: -2px;
+            margin-bottom: 25px;
+        }
+
+        h1 span {
+            color: #1769f5;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #52627a;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 25px;
+            background: #1769f5;
+            color: #ffffff;
+            border-radius: 9px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #104ec0;
+            transform: translateY(-3px);
+        }
+
+        .hero-visual {
+            display: grid;
+            gap: 18px;
+        }
+
+        .visual-card {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: #ffffff;
+            padding: 23px;
+            border: 1px solid #dce8fa;
+            border-radius: 16px;
+            box-shadow: 0 12px 35px rgba(23,105,245,0.07);
+            animation: floatCard 5s ease-in-out infinite;
+        }
+
+        .visual-card:nth-child(2) {
+            animation-delay: 1s;
+            margin-left: 20px;
+        }
+
+        .visual-card:nth-child(3) {
+            animation-delay: 2s;
+        }
+
+        .visual-icon {
+            width: 50px;
+            height: 50px;
+            flex-shrink: 0;
+            border-radius: 12px;
+            background: #e8f1ff;
+            color: #1769f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .visual-card h3 {
+            font-size: 17px;
+            margin-bottom: 4px;
+        }
+
+        .visual-card p {
+            font-size: 14px;
+            margin: 0;
+        }
+
+        @keyframes floatCard {
+            0%, 100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-7px);
+            }
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 45px;
+        }
+
+        h2 {
+            font-size: clamp(28px, 4vw, 40px);
+            line-height: 1.25;
+            margin-bottom: 18px;
+        }
+
+        .section-heading p {
+            color: #58677c;
+        }
+
+        .category-heading {
+            font-size: 25px;
+            color: #102447;
+            margin: 45px 0 22px;
+            padding-left: 15px;
+            border-left: 4px solid #1769f5;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0,1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: #ffffff;
+            padding: 30px;
+            border: 1px solid #e1ebf8;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(23,105,245,0.05);
+            transition: 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            border-color: #1769f5;
+            box-shadow: 0 15px 35px rgba(23,105,245,0.12);
+        }
+
+        .service-card h3 {
+            color: #1769f5;
+            font-size: 20px;
+            line-height: 1.4;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            color: #58677c;
+            font-size: 15px;
+        }
+
+        .light-section {
+            background: #f4f8ff;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0,1fr));
+            gap: 20px;
+        }
+
+        .step {
+            padding: 25px;
+            background: #ffffff;
+            border: 1px solid #e1ebf8;
+            border-radius: 14px;
+        }
+
+        .step-number {
+            color: #1769f5;
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .step h3 {
+            margin-bottom: 10px;
+        }
+
+        .step p {
+            color: #58677c;
+            font-size: 15px;
+        }
+
+        .markets {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .market {
+            padding: 20px 40px;
+            border: 1px solid #dce8fa;
+            border-radius: 12px;
+            background: #f4f8ff;
+            font-weight: bold;
+        }
+
+        .faq {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        details {
+            background: #ffffff;
+            border: 1px solid #e1ebf8;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 14px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        details p {
+            margin-top: 15px;
+            color: #58677c;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0,1fr));
+            gap: 25px;
+        }
+
+        .related-card {
+            padding: 30px;
+            border: 1px solid #dce8fa;
+            border-radius: 18px;
+            background: #f4f8ff;
+        }
+
+        .related-card h3 {
+            margin-bottom: 12px;
+        }
+
+        .related-card p {
+            color: #58677c;
+            margin-bottom: 18px;
+        }
+
+        .related-card a {
+            color: #1769f5;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .cta {
+            background: linear-gradient(130deg,#102447,#164eb0);
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .cta p {
+            max-width: 650px;
+            margin: 0 auto 25px;
+            color: #dce8ff;
+        }
+
+        footer {
+            background: #f4f8ff;
+            padding: 40px 0 80px;
+            text-align: center;
+            color: #52627a;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #1769f5;
+            text-decoration: none;
+        }
+
+        .footer-links {
+            margin: 15px 0;
+        }
+
+        .whatsapp {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 20px rgba(37,211,102,0.35);
+            z-index: 999;
+            transition: 0.3s ease;
+        }
+
+        .whatsapp img {
+            width: 32px;
+            height: 32px;
+        }
+
+        .whatsapp:hover {
+            transform: translateY(-5px) scale(1.08);
+        }
+
+        a:focus-visible,
+        summary:focus-visible {
+            outline: 3px solid #1769f5;
+            outline-offset: 4px;
+        }
+
+        @media (max-width: 900px) {
+
+            .service-grid {
+                grid-template-columns: repeat(2,minmax(0,1fr));
+            }
+
+            .process-grid {
+                grid-template-columns: repeat(2,minmax(0,1fr));
+            }
+
+            .hero-grid {
+                gap: 35px;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 15px;
+                font-size: 14px;
+            }
+
+            .hero {
+                padding: 60px 0;
+                text-align: center;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .visual-card {
+                text-align: left;
+            }
+
+            .visual-card:nth-child(2) {
+                margin-left: 0;
+            }
+
+            section {
+                padding: 55px 0;
+            }
+
+            .service-grid,
+            .process-grid,
+            .related-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-card {
+                padding: 25px;
+            }
+
+            .category-heading {
+                font-size: 22px;
+            }
+
+            .whatsapp {
+                width: 52px;
+                height: 52px;
+                bottom: 18px;
+                right: 18px;
+            }
+
+            .whatsapp img {
+                width: 28px;
+                height: 28px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+
+        <a href="/">
+            <img src="hynex-logo.png"
+                 alt="Hynex Innovation"
+                 class="logo">
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="#services">Services</a>
+            <a href="#process">Our Process</a>
+            <a href="#faq">FAQ</a>
+            <a href="/#contact">Contact</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="container hero-grid">
+
+            <div>
+
+                <div class="eyebrow">
+                    Interview Preparation & Career Coaching
+                </div>
+
+                <h1>
+                    Prepare with Purpose.<br>
+                    <span>Perform with Confidence.</span>
+                </h1>
+
+                <p>
+                    Strengthen your interview readiness, technical
+                    understanding and professional communication
+                    through personalized interview preparation
+                    and career coaching services.
+                </p>
+
+                <a class="btn"
+                   href="https://calendar.app.google/A3ZedJSgjo3asu7D9"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Book a Free Consultation &rarr;
+                </a>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="visual-card">
+                    <div class="visual-icon" aria-hidden="true">&#10003;</div>
+                    <div>
+                        <h3>Interview Readiness</h3>
+                        <p>Structured preparation for your target role.</p>
+                    </div>
+                </div>
+
+                <div class="visual-card">
+                    <div class="visual-icon" aria-hidden="true">&lt;/&gt;</div>
+                    <div>
+                        <h3>Technical Coaching</h3>
+                        <p>Strengthen knowledge and problem-solving skills.</p>
+                    </div>
+                </div>
+
+                <div class="visual-card">
+                    <div class="visual-icon" aria-hidden="true">&#8599;</div>
+                    <div>
+                        <h3>Career Development</h3>
+                        <p>Build confidence and professional direction.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="eyebrow">Our Expertise</div>
+
+                <h2>Prepare for Every Stage of Your Interview Journey</h2>
+
+                <p>
+                    Personalized coaching and professional development
+                    designed around your experience, career goals
+                    and targeted opportunities.
+                </p>
+
+            </div>
+
+            <h3 class="category-heading">Interview Preparation</h3>
+
+            <div class="service-grid">
+
+                <article class="service-card">
+                    <h3>Interview Foundation Training</h3>
+                    <p>
+                        Develop a strong understanding of interview
+                        formats, professional expectations and
+                        effective answer structures.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Mock Interview Sessions</h3>
+                    <p>
+                        Practice realistic interview scenarios
+                        in a supportive environment and identify
+                        opportunities for improvement.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Behavioral Interview Preparation</h3>
+                    <p>
+                        Learn to communicate your experiences,
+                        achievements and problem-solving abilities
+                        through structured examples.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3>HR Interview Preparation</h3>
+                    <p>
+                        Prepare for questions related to your
+                        professional background, motivation,
+                        career expectations and workplace situations.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Job-Specific Interview Preparation</h3>
+                    <p>
+                        Receive targeted preparation aligned
+                        with the responsibilities and qualifications
+                        associated with your desired job role.
+                    </p>
+                </article>
+
+            </div>
+
+            <h3 class="category-heading">Advanced Interview Coaching</h3>
+
+            <div class="service-grid">
+
+                <article class="service-card">
+                    <h3>Advanced Technical Interview Coaching</h3>
+                    <p>
+                        Strengthen relevant technical concepts,
+                        analytical thinking and problem-solving
+                        approaches through focused practice.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Expert-Assisted Interview Support</h3>
+                    <p>
+                        Receive expert-led preparation, practice
+                        and guidance to develop the skills needed
+                        to answer interview questions independently.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Interview Performance Audit</h3>
+                    <p>
+                        Evaluate your interview preparation,
+                        communication approach and performance
+                        to identify strengths and improvement areas.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Interview Feedback & Improvement</h3>
+                    <p>
+                        Receive constructive feedback and practical
+                        recommendations to improve your responses
+                        and preparation for future interviews.
+                    </p>
+                </article>
+
+            </div>
+
+            <h3 class="category-heading">
+                Professional Career Development
+            </h3>
+
+            <div class="service-grid">
+
+                <article class="service-card">
+                    <h3>Professional Communication Training</h3>
+                    <p>
+                        Improve the clarity, structure and
+                        professionalism of your communication
+                        during interviews and workplace interactions.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Confidence Building</h3>
+                    <p>
+                        Develop a more confident interview approach
+                        through preparation, practical exercises
+                        and constructive coaching.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Salary Negotiation Assistance</h3>
+                    <p>
+                        Prepare for compensation discussions
+                        and develop a professional approach
+                        to communicating your expectations.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Offer Review Assistance</h3>
+                    <p>
+                        Review the practical aspects of employment
+                        offers, including responsibilities,
+                        compensation and professional expectations.
+                    </p>
+                </article>
+
+                <article class="service-card">
+                    <h3>Career Growth Guidance</h3>
+                    <p>
+                        Identify professional development priorities
+                        and explore career directions aligned
+                        with your long-term objectives.
+                    </p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="light-section" id="process">
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="eyebrow">Our Process</div>
+
+                <h2>Practice. Improve. Perform.</h2>
+
+            </div>
+
+            <div class="process-grid">
+
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <h3>Initial Assessment</h3>
+                    <p>
+                        Understand your experience, target role
+                        and interview preparation requirements.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <h3>Preparation Strategy</h3>
+                    <p>
+                        Develop a focused coaching approach
+                        aligned with your identified needs.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <h3>Training & Practice</h3>
+                    <p>
+                        Build interview skills through structured
+                        preparation and practical exercises.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">04</div>
+                    <h3>Feedback & Development</h3>
+                    <p>
+                        Review your progress and identify
+                        opportunities for continued improvement.
+                    </p>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="eyebrow">International Career Support</div>
+
+                <h2>Prepare for Opportunities Across Borders</h2>
+
+                <p>
+                    Supporting graduates, experienced professionals
+                    and career changers preparing for opportunities
+                    across international job markets.
+                </p>
+
+            </div>
+
+            <div class="markets">
+                <div class="market">🇺🇸 United States</div>
+                <div class="market">🇨🇦 Canada</div>
+                <div class="market">🇬🇧 United Kingdom</div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="light-section" id="faq">
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="eyebrow">Frequently Asked Questions</div>
+
+                <h2>What You Need to Know</h2>
+
+            </div>
+
+            <div class="faq">
+
+                <details>
+                    <summary>
+                        What does interview preparation include?
+                    </summary>
+                    <p>
+                        Our services include interview foundation
+                        training, mock interviews, behavioral
+                        preparation, HR interview preparation
+                        and job-specific coaching.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        Do you provide technical interview coaching?
+                    </summary>
+                    <p>
+                        Yes. Technical interview coaching focuses
+                        on relevant concepts, problem-solving
+                        approaches and practice aligned with
+                        your targeted job role.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        Can experienced professionals benefit from coaching?
+                    </summary>
+                    <p>
+                        Yes. Coaching can support graduates,
+                        experienced professionals and individuals
+                        preparing for career transitions.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        What is expert-assisted interview support?
+                    </summary>
+                    <p>
+                        It includes expert-led practice, preparation
+                        and feedback before or after interviews.
+                        Candidates remain responsible for completing
+                        employer assessments and interviews independently.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        Can you assist with salary negotiations?
+                    </summary>
+                    <p>
+                        Yes. We provide guidance to help candidates
+                        prepare for compensation discussions and
+                        communicate their expectations professionally.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        Does interview coaching guarantee employment?
+                    </summary>
+                    <p>
+                        Interview coaching is designed to improve
+                        preparation and professional skills.
+                        Employment decisions remain with employers,
+                        and coaching does not guarantee employment.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>
+                        How much do these services cost?
+                    </summary>
+                    <p>
+                        Available service options, pricing and
+                        coaching requirements can be discussed
+                        during your initial consultation.
+                    </p>
+                </details>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="eyebrow">Explore Our Services</div>
+
+                <h2>Support Beyond Interview Preparation</h2>
+
+            </div>
+
+            <div class="related-grid">
+
+                <article class="related-card">
+                    <h3>Job Search Assistance</h3>
+
+                    <p>
+                        Discover personalized job market research
+                        and targeted job application assistance.
+                    </p>
+
+                    <a href="/job-search-assistance.html">
+                        Explore Service &rarr;
+                    </a>
+                </article>
+
+                <article class="related-card">
+                    <h3>Resume & LinkedIn Optimization</h3>
+
+                    <p>
+                        Strengthen your professional profile
+                        through resume development and LinkedIn
+                        optimization.
+                    </p>
+
+                    <a href="/resume-linkedin-optimization.html">
+                        Explore Service &rarr;
+                    </a>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+
+            <h2>Your Next Interview Deserves Your Best Preparation.</h2>
+
+            <p>
+                Let us help you develop the knowledge, communication
+                and confidence needed to approach your next
+                professional opportunity with clarity.
+            </p>
+
+            <a class="btn"
+               href="https://calendar.app.google/A3ZedJSgjo3asu7D9"
+               target="_blank"
+               rel="noopener noreferrer">
+                Schedule Your Free Consultation
+            </a>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container">
+
+        <strong>Hynex Innovation LLC</strong>
+
+        <p>Connecting People to the Right Opportunities.</p>
+
+        <div class="footer-links">
+
+            <a href="mailto:info@hynexinnovation.com">
+                info@hynexinnovation.com
+            </a>
+
+            <br>
+
+            <a href="tel:+14843174744">
+                +1 (484) 317-4744
+            </a>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="/privacy-policy.html">Privacy Policy</a>
+            |
+            <a href="/terms.html">Terms & Conditions</a>
+            |
+            <a href="https://www.linkedin.com/company/hynex-innovation/">
+                LinkedIn
+            </a>
+            |
+            <a href="https://www.instagram.com/hynex.innovation/">
+                Instagram
+            </a>
+
+        </div>
+
+        <p>&copy; Hynex Innovation LLC. All rights reserved.</p>
+
+    </div>
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/919624890600"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contact us on WhatsApp">
+
+    <img src="https://cdn.simpleicons.org/whatsapp/ffffff"
+         alt="WhatsApp"
+         width="32"
+         height="32">
+
+</a>
+
+</body>
+</html>
