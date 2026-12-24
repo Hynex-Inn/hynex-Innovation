@@ -354,6 +354,51 @@
                 transition: none !important;
             }
         }
+
+        /* WhatsApp Floating Logo Button */
+
+.whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 60px;
+    height: 60px;
+    padding: 0;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 20px rgba(37, 211, 102, 0.35);
+    z-index: 999;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.whatsapp img {
+    width: 32px;
+    height: 32px;
+}
+
+.whatsapp:hover {
+    transform: translateY(-5px) scale(1.08);
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.45);
+}
+
+@media (max-width: 768px) {
+    .whatsapp {
+        width: 52px;
+        height: 52px;
+        bottom: 18px;
+        right: 18px;
+    }
+
+    .whatsapp img {
+        width: 28px;
+        height: 28px;
+    }
+}
+            
     </style>
 </head>
 
@@ -678,8 +723,14 @@
 <a class="whatsapp"
    href="https://wa.me/919624890600"
    target="_blank"
-   rel="noopener noreferrer">
-    WhatsApp
+   rel="noopener noreferrer"
+   aria-label="Contact us on WhatsApp">
+
+    <img src="https://cdn.simpleicons.org/whatsapp/ffffff"
+         alt="WhatsApp"
+         width="32"
+         height="32">
+
 </a>
 
 </body>
