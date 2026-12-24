@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Job Search Assistance Services | Hynex Innovation</title>
+
+    <meta name="description" content="Professional job search assistance across the USA, Canada and UK. Get personalized job market research, resume optimization, LinkedIn optimization and daily job application support.">
+
+    <link rel="canonical" href="https://hynexinnovation.com/job-search-assistance.html">
+    <link rel="icon" href="hynex-logo.png">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #102447;
+            line-height: 1.7;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1180px;
+            margin: auto;
+        }
+
+        header {
+            background: #ffffff;
+            border-bottom: 1px solid #e2eaf5;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 14px 0;
+        }
+
+        .logo {
+            width: 165px;
+            max-width: 100%;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #102447;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #1769f5;
+        }
+
+        .hero {
+            padding: 110px 0;
+            background: radial-gradient(
+                circle at 85% 20%,
+                #dceaff,
+                #f5f9ff 50%,
+                #ffffff
+            );
+        }
+
+        .hero-content {
+            max-width: 850px;
+        }
+
+        .eyebrow {
+            color: #1769f5;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: clamp(38px, 5vw, 65px);
+            line-height: 1.15;
+            letter-spacing: -2px;
+            margin-bottom: 25px;
+        }
+
+        h1 span {
+            color: #1769f5;
+        }
+
+        .hero p {
+            font-size: 19px;
+            color: #52627a;
+            max-width: 720px;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #1769f5;
+            color: #ffffff;
+            padding: 15px 25px;
+            border-radius: 9px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #104ec0;
+            transform: translateY(-3px);
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 45px;
+        }
+
+        h2 {
+            font-size: clamp(28px, 4vw, 40px);
+            line-height: 1.25;
+            margin-bottom: 18px;
+        }
+
+        .section-heading p,
+        .card p {
+            color: #58677c;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #ffffff;
+            padding: 35px;
+            border: 1px solid #e1ebf8;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(23, 105, 245, 0.05);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: #1769f5;
+            box-shadow: 0 15px 35px rgba(23, 105, 245, 0.12);
+        }
+
+        .card h3 {
+            color: #1769f5;
+            font-size: 22px;
+            margin-bottom: 15px;
+        }
+
+        .card ul {
+            padding-left: 20px;
+            margin-top: 18px;
+            color: #52627a;
+        }
+
+        .card li {
+            margin-bottom: 6px;
+        }
+
+        .light-section {
+            background: #f4f8ff;
+        }
+
+        .process {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 20px;
+        }
+
+        .step {
+            padding: 25px;
+            background: #ffffff;
+            border-radius: 14px;
+            border: 1px solid #e1ebf8;
+        }
+
+        .step-number {
+            color: #1769f5;
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .step h3 {
+            margin-bottom: 10px;
+        }
+
+        .step p {
+            color: #58677c;
+            font-size: 15px;
+        }
+
+        .markets {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .market {
+            padding: 20px 40px;
+            border: 1px solid #dce8fa;
+            border-radius: 12px;
+            background: #f4f8ff;
+            font-weight: bold;
+        }
+
+        .faq {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        details {
+            background: #ffffff;
+            border: 1px solid #e1ebf8;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 14px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        details p {
+            margin-top: 15px;
+            color: #58677c;
+        }
+
+        .cta {
+            background: linear-gradient(130deg, #102447, #164eb0);
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .cta p {
+            max-width: 650px;
+            margin: 0 auto 25px;
+            color: #dce8ff;
+        }
+
+        footer {
+            background: #f4f8ff;
+            padding: 40px 0;
+            text-align: center;
+            color: #52627a;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #1769f5;
+            text-decoration: none;
+        }
+
+        .footer-links {
+            margin: 15px 0;
+        }
+
+        .whatsapp {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            padding: 12px 20px;
+            background: #168c4b;
+            color: #ffffff;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            z-index: 99;
+            box-shadow: 0 5px 20px #0002;
+        }
+
+        @media (max-width: 768px) {
+            .navbar {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 15px;
+                font-size: 14px;
+            }
+
+            .hero {
+                padding: 65px 0;
+                text-align: center;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 55px 0;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .process {
+                grid-template-columns: 1fr;
+            }
+
+            .card {
+                padding: 25px;
+            }
+
+            .whatsapp {
+                font-size: 13px;
+                bottom: 15px;
+                right: 15px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                transition: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+        <a href="/">
+            <img src="hynex-logo.png"
+                 alt="Hynex Innovation"
+                 class="logo">
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="#services">Services</a>
+            <a href="#process">Our Process</a>
+            <a href="#faq">FAQ</a>
+            <a href="/#contact">Contact</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="container hero-content">
+            <div class="eyebrow">
+                Professional Job Search Assistance
+            </div>
+
+            <h1>
+                Your Job Search.<br>
+                <span>Our Expertise.</span>
+            </h1>
+
+            <p>
+                Take a more strategic approach to your career with
+                personalized job search assistance designed around
+                your skills, experience and professional goals.
+            </p>
+
+            <a class="btn"
+               href="https://calendar.app.google/A3ZedJSgjo3asu7D9"
+               target="_blank"
+               rel="noopener noreferrer">
+                Book a Free Consultation &rarr;
+            </a>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+
+            <div class="section-heading">
+                <div class="eyebrow">Our Services</div>
+                <h2>A Smarter Approach to Your Job Search</h2>
+                <p>
+                    Personalized support designed to strengthen
+                    your professional presence and connect you
+                    with relevant career opportunities.
+                </p>
+            </div>
+
+            <div class="grid">
+
+                <article class="card">
+                    <h3>Personalized Job Market Research</h3>
+                    <p>
+                        Understand the job market and identify opportunities
+                        that align with your professional background
+                        and career objectives.
+                    </p>
+                    <ul>
+                        <li>Relevant job role identification</li>
+                        <li>Skills and experience alignment</li>
+                        <li>Targeted opportunity research</li>
+                        <li>Personalized job search strategy</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>Resume Optimization</h3>
+                    <p>
+                        Present your qualifications through a professionally
+                        structured resume tailored to your target roles.
+                    </p>
+                    <ul>
+                        <li>ATS-friendly resume formatting</li>
+                        <li>Relevant keyword optimization</li>
+                        <li>Professional achievement presentation</li>
+                        <li>Job role alignment</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>LinkedIn Profile Optimization</h3>
+                    <p>
+                        Strengthen your professional identity and improve
+                        how your experience and skills are presented
+                        to potential employers.
+                    </p>
+                    <ul>
+                        <li>Professional headline optimization</li>
+                        <li>About section improvement</li>
+                        <li>Experience and skills presentation</li>
+                        <li>Profile keyword alignment</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>Daily Job Applications</h3>
+                    <p>
+                        Maintain a consistent and focused job search
+                        through ongoing application assistance
+                        based on your career preferences.
+                    </p>
+                    <ul>
+                        <li>Relevant opportunity selection</li>
+                        <li>Targeted job applications</li>
+                        <li>Role and experience alignment</li>
+                        <li>Consistent application support</li>
+                    </ul>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="light-section">
+        <div class="container">
+
+            <div class="section-heading">
+                <div class="eyebrow">Our Process</div>
+                <h2>From Career Goals to Career Opportunities</h2>
+            </div>
+
+            <div class="process">
+
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <h3>Consultation</h3>
+                    <p>
+                        Understand your experience, preferences
+                        and career objectives.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <h3>Market Research</h3>
+                    <p>
+                        Identify relevant roles and opportunities
+                        based on your professional background.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <h3>Profile Optimization</h3>
+                    <p>
+                        Strengthen your resume and LinkedIn
+                        profile for targeted opportunities.
+                    </p>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">04</div>
+                    <h3>Job Applications</h3>
+                    <p>
+                        Begin consistent, targeted job
+                        application assistance.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+                <div class="eyebrow">Global Career Support</div>
+                <h2>Career Opportunities Across Borders</h2>
+                <p>
+                    Supporting graduates, experienced professionals
+                    and individuals exploring career transitions
+                    across three international markets.
+                </p>
+            </div>
+
+            <div class="markets">
+                <div class="market">🇺🇸 United States</div>
+                <div class="market">🇨🇦 Canada</div>
+                <div class="market">🇬🇧 United Kingdom</div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="light-section" id="faq">
+        <div class="container">
+
+            <div class="section-heading">
+                <div class="eyebrow">Frequently Asked Questions</div>
+                <h2>What You Need to Know</h2>
+            </div>
+
+            <div class="faq">
+
+                <details>
+                    <summary>What is job search assistance?</summary>
+                    <p>
+                        Job search assistance provides professional
+                        support with market research, resume optimization,
+                        LinkedIn optimization and targeted job applications.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Who can benefit from these services?</summary>
+                    <p>
+                        Graduates, experienced professionals and individuals
+                        seeking new career opportunities or career transitions.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Which countries do you support?</summary>
+                    <p>
+                        We provide job search assistance for professionals
+                        targeting opportunities in the United States,
+                        Canada and United Kingdom.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>Does Hynex Innovation guarantee employment?</summary>
+                    <p>
+                        Hiring decisions remain with employers.
+                        Our services are designed to support and strengthen
+                        your job search rather than guarantee employment.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>How much do your services cost?</summary>
+                    <p>
+                        Service options, pricing and applicable terms
+                        can be discussed during your initial consultation.
+                    </p>
+                </details>
+
+                <details>
+                    <summary>How can I get started?</summary>
+                    <p>
+                        Book a free consultation with our team to
+                        discuss your professional background,
+                        career goals and service requirements.
+                    </p>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>Your Next Career Move Starts Here.</h2>
+            <p>
+                Let us understand your career goals and explore
+                how our job search assistance can support
+                your professional journey.
+            </p>
+
+            <a class="btn"
+               href="https://calendar.app.google/A3ZedJSgjo3asu7D9"
+               target="_blank"
+               rel="noopener noreferrer">
+                Schedule Your Free Consultation
+            </a>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container">
+        <strong>Hynex Innovation LLC</strong>
+
+        <p>Connecting People to the Right Opportunities.</p>
+
+        <div class="footer-links">
+            <a href="mailto:info@hynexinnovation.com">
+                info@hynexinnovation.com
+            </a>
+            <br>
+            <a href="tel:+14843174744">
+                +1 (484) 317-4744
+            </a>
+        </div>
+
+        <div class="footer-links">
+            <a href="/privacy-policy.html">Privacy Policy</a>
+            |
+            <a href="/terms.html">Terms & Conditions</a>
+            |
+            <a href="https://www.linkedin.com/company/hynex-innovation/">
+                LinkedIn
+            </a>
+            |
+            <a href="https://www.instagram.com/hynex.innovation/">
+                Instagram
+            </a>
+        </div>
+
+        <p>&copy; Hynex Innovation LLC. All rights reserved.</p>
+    </div>
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/919624890600"
+   target="_blank"
+   rel="noopener noreferrer">
+    WhatsApp
+</a>
+
+</body>
+</html>
