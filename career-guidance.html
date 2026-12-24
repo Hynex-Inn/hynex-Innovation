@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Career Guidance & Job Search Strategy Services | Hynex Innovation</title>
+
+    <meta name="description" content="Professional career counseling, career planning, skills assessment, job search strategy and personalized career guidance for professionals across the USA, Canada and UK.">
+
+    <link rel="canonical" href="https://hynexinnovation.com/career-guidance.html">
+    <link rel="icon" href="hynex-logo.png">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 130px;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #ffffff;
+            color: #102447;
+            line-height: 1.7;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1180px;
+            margin: auto;
+        }
+
+        header {
+            background: #ffffff;
+            border-bottom: 1px solid #e2eaf5;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 20px;
+            padding: 14px 0;
+        }
+
+        .logo {
+            width: 165px;
+            max-width: 100%;
+        }
+
+        nav {
+            display: flex;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: #102447;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        nav a:hover {
+            color: #1769f5;
+        }
+
+        .hero {
+            padding: 100px 0;
+            background: radial-gradient(
+                circle at 85% 20%,
+                #dceaff,
+                #f5f9ff 50%,
+                #ffffff
+            );
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            align-items: center;
+            gap: 65px;
+        }
+
+        .eyebrow {
+            color: #1769f5;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+        }
+
+        h1 {
+            font-size: clamp(36px,5vw,60px);
+            line-height: 1.15;
+            letter-spacing: -2px;
+            margin-bottom: 25px;
+        }
+
+        h1 span {
+            color: #1769f5;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #52627a;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 25px;
+            background: #1769f5;
+            color: #ffffff;
+            border-radius: 9px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s ease;
+        }
+
+        .btn:hover {
+            background: #104ec0;
+            transform: translateY(-3px);
+        }
+
+        .hero-visual {
+            display: grid;
+            gap: 18px;
+        }
+
+        .visual-card {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: #ffffff;
+            padding: 23px;
+            border: 1px solid #dce8fa;
+            border-radius: 16px;
+            box-shadow: 0 12px 35px rgba(23,105,245,0.07);
+            animation: floatCard 5s ease-in-out infinite;
+        }
+
+        .visual-card:nth-child(2) {
+            animation-delay: 1s;
+            margin-left: 20px;
+        }
+
+        .visual-card:nth-child(3) {
+            animation-delay: 2s;
+        }
+
+        .visual-icon {
+            width: 50px;
+            height: 50px;
+            flex-shrink: 0;
+            border-radius: 12px;
+            background: #e8f1ff;
+            color: #1769f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .visual-card h3 {
+            font-size: 17px;
+            margin-bottom: 4px;
+        }
+
+        .visual-card p {
+            font-size: 14px;
+            margin: 0;
+        }
+
+        @keyframes floatCard {
+
+            0%,100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-7px);
+            }
+        }
+
+        section {
+            padding: 80px 0;
+        }
+
+        .section-heading {
+            text-align: center;
+            max-width: 750px;
+            margin: 0 auto 45px;
+        }
+
+        h2 {
+            font-size: clamp(28px,4vw,40px);
+            line-height: 1.25;
+            margin-bottom: 18px;
+        }
+
+        .section-heading p {
+            color: #58677c;
+        }
+
+        .category-heading {
+            font-size: 25px;
+            color: #102447;
+            margin: 45px 0 22px;
+            padding-left: 15px;
+            border-left: 4px solid #1769f5;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(3,minmax(0,1fr));
+            gap: 25px;
+        }
+
+        .service-card {
+            background: #ffffff;
+            padding: 30px;
+            border: 1px solid #e1ebf8;
+            border-radius: 18px;
+            box-shadow: 0 8px 30px rgba(23,105,245,0.05);
+            transition: 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            border-color: #1769f5;
+            box-shadow: 0 15px 35px rgba(23,105,245,0.12);
+        }
+
+        .service-card h3 {
+            color: #1769f5;
+            font-size: 20px;
+            line-height: 1.4;
+            margin-bottom: 15px;
+        }
+
+        .service-card p {
+            color: #58677c;
+            font-size: 15px;
+        }
+
+        .light-section {
+            background: #f4f8ff;
+        }
+
+        .process-grid {
+            display: grid;
+            grid-template-columns: repeat(4,minmax(0,1fr));
+            gap: 20px;
+        }
+
+        .step {
+            padding: 25px;
+            background: #ffffff;
+            border: 1px solid #e1ebf8;
+            border-radius: 14px;
+        }
+
+        .step-number {
+            color: #1769f5;
+            font-size: 30px;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .step h3 {
+            margin-bottom: 10px;
+        }
+
+        .step p {
+            color: #58677c;
+            font-size: 15px;
+        }
+
+        .markets {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .market {
+            padding: 20px 40px;
+            border: 1px solid #dce8fa;
+            border-radius: 12px;
+            background: #f4f8ff;
+            font-weight: bold;
+        }
+
+        .faq {
+            max-width: 850px;
+            margin: auto;
+        }
+
+        details {
+            background: #ffffff;
+            border: 1px solid #e1ebf8;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 14px;
+        }
+
+        summary {
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        details p {
+            margin-top: 15px;
+            color: #58677c;
+        }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: repeat(3,minmax(0,1fr));
+            gap: 25px;
+        }
+
+        .related-card {
+            padding: 30px;
+            border: 1px solid #dce8fa;
+            border-radius: 18px;
+            background: #f4f8ff;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .related-card h3 {
+            margin-bottom: 12px;
+        }
+
+        .related-card p {
+            color: #58677c;
+            margin-bottom: 18px;
+        }
+
+        .related-card a {
+            color: #1769f5;
+            font-weight: bold;
+            text-decoration: none;
+            margin-top: auto;
+        }
+
+        .cta {
+            background: linear-gradient(130deg,#102447,#164eb0);
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .cta p {
+            max-width: 650px;
+            margin: 0 auto 25px;
+            color: #dce8ff;
+        }
+
+        footer {
+            background: #f4f8ff;
+            padding: 40px 0 80px;
+            text-align: center;
+            color: #52627a;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #1769f5;
+            text-decoration: none;
+        }
+
+        .footer-links {
+            margin: 15px 0;
+        }
+
+        .whatsapp {
+            position: fixed;
+            bottom: 25px;
+            right: 25px;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 20px rgba(37,211,102,0.35);
+            z-index: 999;
+            transition: 0.3s ease;
+        }
+
+        .whatsapp img {
+            width: 32px;
+            height: 32px;
+        }
+
+        .whatsapp:hover {
+            transform: translateY(-5px) scale(1.08);
+        }
+
+        a:focus-visible,
+        summary:focus-visible {
+            outline: 3px solid #1769f5;
+            outline-offset: 4px;
+        }
+
+        /* Balanced Desktop Service Cards */
+
+        @media (min-width: 901px) {
+
+            .service-grid {
+                grid-template-columns: repeat(6,minmax(0,1fr));
+            }
+
+            .service-grid .service-card {
+                grid-column: span 2;
+            }
+
+            .service-grid .service-card:nth-child(4):nth-last-child(2),
+            .service-grid .service-card:nth-child(5):last-child {
+                grid-column: span 3;
+            }
+
+            .service-grid .service-card:nth-child(4):last-child {
+                grid-column: 3 / 5;
+            }
+        }
+
+        @media (max-width: 900px) {
+
+            .service-grid {
+                grid-template-columns: repeat(2,minmax(0,1fr));
+            }
+
+            .process-grid {
+                grid-template-columns: repeat(2,minmax(0,1fr));
+            }
+
+            .hero-grid {
+                gap: 35px;
+            }
+
+            .related-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+
+            .navbar {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 15px;
+                font-size: 14px;
+            }
+
+            .hero {
+                padding: 60px 0;
+                text-align: center;
+            }
+
+            .hero-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .visual-card {
+                text-align: left;
+            }
+
+            .visual-card:nth-child(2) {
+                margin-left: 0;
+            }
+
+            section {
+                padding: 55px 0;
+            }
+
+            .service-grid,
+            .process-grid,
+            .related-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .service-card {
+                padding: 25px;
+            }
+
+            .category-heading {
+                font-size: 22px;
+            }
+
+            .whatsapp {
+                width: 52px;
+                height: 52px;
+                bottom: 18px;
+                right: 18px;
+            }
+
+            .whatsapp img {
+                width: 28px;
+                height: 28px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+
+            html {
+                scroll-behavior: auto;
+            }
+
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<header>
+    <div class="container navbar">
+
+        <a href="/">
+            <img src="hynex-logo.png"
+                 alt="Hynex Innovation"
+                 class="logo">
+        </a>
+
+        <nav aria-label="Main navigation">
+            <a href="/">Home</a>
+            <a href="#services">Services</a>
+            <a href="#process">Our Process</a>
+            <a href="#faq">FAQ</a>
+            <a href="/#contact">Contact</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+    <section class="hero">
+        <div class="container hero-grid">
+
+            <div>
+
+                <div class="eyebrow">
+                    Career Guidance & Job Search Strategy
+                </div>
+
+                <h1>
+                    Find Your Direction.<br>
+                    <span>Build Your Future.</span>
+                </h1>
+
+                <p>
+                    Make informed career decisions through personalized
+                    guidance, professional assessment and a structured
+                    job search strategy aligned with your experience,
+                    strengths and ambitions.
+                </p>
+
+                <a class="btn"
+                   href="https://calendar.app.google/A3ZedJSgjo3asu7D9"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Book a Free Consultation &rarr;
+                </a>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="visual-card">
+
+                    <div class="visual-icon" aria-hidden="true">&#10003;</div>
+
+                    <div>
+                        <h3>Career Assessment</h3>
+                        <p>Understand your strengths and career potential.</p>
+                    </div>
+
+                </div>
+
+                <div class="visual-card">
+
+                    <div class="visual-icon" aria-hidden="true">&#9678;</div>
+
+                    <div>
+                        <h3>Strategic Planning</h3>
+                        <p>Develop a focused career direction.</p>
+                    </div>
+
+                </div>
+
+                <div class="visual-card">
+
+                    <div class="visual-icon" aria-hidden="true">&#8599;</div>
+
+                    <div>
+                        <h3>Professional Growth</h3>
+                        <p>Build a roadmap for long-term development.</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="eyebrow">Our Expertise</div>
+
+                <h2>Build a Career Strategy That Works for You</h2>
+
+                <p>
+                    Personalized career support designed to help
+                    you understand your professional potential,
+                    identify suitable opportunities and take
+                    informed steps toward your career goals.
+                </p>
+
+            </div>
+
+            <h3 class="category-heading">
+                Career Assessment & Counseling
+            </h3>
+
+            <div class="service-grid">
+
+                <article class="service-card">
+
+                    <h3>Personalized Career Counseling</h3>
+
+                    <p>
+                        Receive individualized guidance based
+                        on your professional background,
+                        interests, career challenges and
+                        long-term ambitions.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <h3>Professional Profile Assessment</h3>
+
+                    <p>
+                        Evaluate your qualifications, professional
+                        achievements and existing career profile
+                        to understand your current positioning.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <h3>Skills & Experience Analysis</h3>
+
+                    <p>
+                        Identify transferable skills, technical
+                        strengths and relevant professional
+                        experience aligned with your career goals.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <h3>Career Goal Identification</h3>
+
+                    <p>
+                        Define realistic professional objectives
+                        and establish a clear direction based
+                        on your preferences and ambitions.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <h3>Skill Gap Analysis</h3>
+
+                    <p>
+                        Compare your existing capabilities with
+                        relevant job requirements and identify
+                        areas for professional improvement.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <h3 class="category-heading">
+                Career Strategy & Planning
+            </h3>
+
+            <div class="service-grid">
+
+                <article class="service-card">
+
+                    <h3>Target Job Role Identification</h3>
+
+                    <p>
+                        Explore suitable job roles based on your
+                        qualifications, experience, technical
+                        expertise and professional preferences.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <h3>Job Market & Industry Guidance</h3>
+
+                    <p>
+                        Develop a better understanding of relevant
+                        industries, employer expectations and
+                        potential career opportunities.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <h3>Personalized Job Search Strategy</h3>
+
+                    <p>
+                        Establish a structured job search approach
+                        that reflects your target roles, career
+                        objectives and individual circumstances.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <h3>Career Growth Roadmap</h3>
+
+                    <p>
+                        Develop a practical roadmap outlining
+                        professional development priorities,
+                        career milestones and potential next steps.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <h3>Job Application Strategy</h3>
+
+                    <p>
+                        Identify suitable application channels,
+                        prioritize relevant opportunities and
+                        develop a more focused approach to applications.
+                    </p>
+
+                </article>
+
+            </div>
+
+            <h3 class="category-heading">
+                Ongoing Professional Support
+            </h3>
+
+            <div class="service-grid">
+
+                <article class="service-card">
+
+                    <h3>Dedicated Career Manager</h3>
+
+                    <p>
+                        Receive personalized coordination and
+                        ongoing career support through a dedicated
+                        career manager, depending on your selected
+                        service plan.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <h3>Recruiter Outreach Support</h3>
+
+                    <p>
+                        Develop a professional approach to
+                        communicating with relevant recruiters
+                        and hiring professionals.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <h3>Professional Networking Guidance</h3>
+
+                    <p>
+                        Learn how to establish meaningful
+                        professional connections and strengthen
+                        your presence within relevant industries.
+                    </p>
+
+                </article>
+
+                <article class="service-card">
+
+                    <h3>Ongoing Career Progress Review</h3>
+
+                    <p>
+                        Review your career development progress,
+                        identify emerging challenges and refine
+                        your approach according to your goals.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="light-section" id="process">
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="eyebrow">Our Process</div>
+
+                <h2>A Clear Direction for Your Professional Journey</h2>
+
+            </div>
+
+            <div class="process-grid">
+
+                <div class="step">
+
+                    <div class="step-number">01</div>
+
+                    <h3>Discover</h3>
+
+                    <p>
+                        Understand your professional background,
+                        career challenges and personal ambitions.
+                    </p>
+
+                </div>
+
+                <div class="step">
+
+                    <div class="step-number">02</div>
+
+                    <h3>Assess</h3>
+
+                    <p>
+                        Evaluate your skills, experience,
+                        strengths and areas for improvement.
+                    </p>
+
+                </div>
+
+                <div class="step">
+
+                    <div class="step-number">03</div>
+
+                    <h3>Strategize</h3>
+
+                    <p>
+                        Develop a personalized career direction
+                        and structured job search strategy.
+                    </p>
+
+                </div>
+
+                <div class="step">
+
+                    <div class="step-number">04</div>
+
+                    <h3>Develop</h3>
+
+                    <p>
+                        Review progress and refine your career
+                        approach through ongoing guidance.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="eyebrow">
+                    International Career Support
+                </div>
+
+                <h2>Career Guidance Across Global Job Markets</h2>
+
+                <p>
+                    Supporting graduates, experienced professionals
+                    and individuals exploring career transitions
+                    across international job markets.
+                </p>
+
+            </div>
+
+            <div class="markets">
+
+                <div class="market">🇺🇸 United States</div>
+
+                <div class="market">🇨🇦 Canada</div>
+
+                <div class="market">🇬🇧 United Kingdom</div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="light-section" id="faq">
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="eyebrow">
+                    Frequently Asked Questions
+                </div>
+
+                <h2>What You Need to Know</h2>
+
+            </div>
+
+            <div class="faq">
+
+                <details>
+
+                    <summary>
+                        What is professional career guidance?
+                    </summary>
+
+                    <p>
+                        Professional career guidance helps
+                        individuals understand their strengths,
+                        identify suitable career paths and
+                        develop practical strategies aligned
+                        with their professional goals.
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary>
+                        Who can benefit from career counseling?
+                    </summary>
+
+                    <p>
+                        Graduates, experienced professionals,
+                        career changers and individuals seeking
+                        a clearer professional direction can
+                        benefit from personalized career guidance.
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary>
+                        Can you help me identify suitable job roles?
+                    </summary>
+
+                    <p>
+                        Yes. We review your qualifications,
+                        experience, skills and preferences to
+                        help identify relevant career opportunities
+                        and suitable target roles.
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary>
+                        What is a personalized career roadmap?
+                    </summary>
+
+                    <p>
+                        A personalized career roadmap outlines
+                        your professional objectives, development
+                        priorities and practical steps to support
+                        your long-term career direction.
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary>
+                        Will I receive a dedicated career manager?
+                    </summary>
+
+                    <p>
+                        Dedicated career management is available
+                        according to the selected service plan.
+                        Our team can discuss available options
+                        during your initial consultation.
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary>
+                        Is career guidance different from job application assistance?
+                    </summary>
+
+                    <p>
+                        Career guidance focuses on assessment,
+                        planning and professional direction.
+                        Job application assistance focuses on
+                        researching relevant opportunities and
+                        supporting the application process.
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary>
+                        Does career guidance guarantee a job?
+                    </summary>
+
+                    <p>
+                        Career guidance supports informed decision-making
+                        and professional development. Hiring decisions
+                        remain with employers, and employment is
+                        not guaranteed through career guidance.
+                    </p>
+
+                </details>
+
+                <details>
+
+                    <summary>
+                        How can I get started?
+                    </summary>
+
+                    <p>
+                        Schedule a free consultation to discuss
+                        your professional background, career goals
+                        and individual requirements. Available service
+                        options and pricing can be explained during
+                        the consultation.
+                    </p>
+
+                </details>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section>
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div class="eyebrow">Explore Our Services</div>
+
+                <h2>Comprehensive Support for Your Career Journey</h2>
+
+            </div>
+
+            <div class="related-grid">
+
+                <article class="related-card">
+
+                    <h3>Job Search Assistance</h3>
+
+                    <p>
+                        Explore personalized job market research
+                        and targeted job application support.
+                    </p>
+
+                    <a href="/job-search-assistance.html">
+                        Explore Service &rarr;
+                    </a>
+
+                </article>
+
+                <article class="related-card">
+
+                    <h3>Resume & LinkedIn Optimization</h3>
+
+                    <p>
+                        Strengthen your resume, LinkedIn profile
+                        and professional branding.
+                    </p>
+
+                    <a href="/resume-linkedin-optimization.html">
+                        Explore Service &rarr;
+                    </a>
+
+                </article>
+
+                <article class="related-card">
+
+                    <h3>Interview Preparation</h3>
+
+                    <p>
+                        Develop your technical knowledge,
+                        communication and interview readiness.
+                    </p>
+
+                    <a href="/interview-preparation.html">
+                        Explore Service &rarr;
+                    </a>
+
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+
+            <h2>Your Career Deserves a Clear Direction.</h2>
+
+            <p>
+                Take the first step toward informed career
+                decisions, meaningful professional development
+                and a structured strategy for your future.
+            </p>
+
+            <a class="btn"
+               href="https://calendar.app.google/A3ZedJSgjo3asu7D9"
+               target="_blank"
+               rel="noopener noreferrer">
+
+                Schedule Your Free Consultation
+
+            </a>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <div class="container">
+
+        <strong>Hynex Innovation LLC</strong>
+
+        <p>Connecting People to the Right Opportunities.</p>
+
+        <div class="footer-links">
+
+            <a href="mailto:info@hynexinnovation.com">
+                info@hynexinnovation.com
+            </a>
+
+            <br>
+
+            <a href="tel:+14843174744">
+                +1 (484) 317-4744
+            </a>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="/privacy-policy.html">Privacy Policy</a>
+            |
+            <a href="/terms.html">Terms & Conditions</a>
+            |
+            <a href="https://www.linkedin.com/company/hynex-innovation/">
+                LinkedIn
+            </a>
+            |
+            <a href="https://www.instagram.com/hynex.innovation/">
+                Instagram
+            </a>
+
+        </div>
+
+        <p>&copy; Hynex Innovation LLC. All rights reserved.</p>
+
+    </div>
+</footer>
+
+<a class="whatsapp"
+   href="https://wa.me/919624890600"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Contact us on WhatsApp">
+
+    <img src="https://cdn.simpleicons.org/whatsapp/ffffff"
+         alt="WhatsApp"
+         width="32"
+         height="32">
+
+</a>
+
+</body>
+</html>
