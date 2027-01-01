@@ -184,12 +184,21 @@
 
 /* Desktop hero image positioning */
 @media (min-width: 901px) {
+    .hero {
+        background: #0c1725;
+    }
+
     .hero .hero-photo {
-        inset: 0;
+        inset: 100px 0 0 0;
         width: 100%;
-        height: 100%;
+        height: calc(100% - 100px);
         object-fit: cover;
         object-position: center top;
         transform: none;
+        mask-image: linear-gradient(
+            to bottom,
+            transparent,
+            black 20px
+        );
     }
 }
